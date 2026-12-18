@@ -1,0 +1,6 @@
+.venv/
+.venv_scorer/
+.venv_py313/
+__pycache__/
+*.pyc
+.DS_Store
